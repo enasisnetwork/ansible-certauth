@@ -318,7 +318,7 @@ help: Convert to `X | None`
 120 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/sslca/params.py:137:18
     |
 135 |         items = value.items()
@@ -365,7 +365,7 @@ help: Convert to `X | None`
 162 |         """
     |
 
-PLR1704 Redefining argument with the local name `value`
+PLR1704 Redefining parameter with the local name `value`
    --> collection/plugins/action/sslca/params.py:179:18
     |
 177 |         items = value.items()
